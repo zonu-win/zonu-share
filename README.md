@@ -13,11 +13,11 @@
 [![Engine](https://img.shields.io/badge/Built%20With-Rust%20%2B%20Tauri%20v2-ea580c?style=for-the-badge&logo=rust&logoColor=white)](./docs/ARCHITECTURE.md)
 [![Privacy](https://img.shields.io/badge/Telemetry-Zero%20Tracking-7c3aed?style=for-the-badge)](./SECURITY.md)
 
-[What Is Zonu Share?](#what-is-zonu-share) · [Use Cases](#what-can-you-use-zonu-share-for) · [Downloads](#cross-platform-downloads--availability) · [Screenshots](#interface--screenshots) · [Why Zonu Share?](#why-zonu-share) · [Architecture](#how-it-works) · [Quick Start](#quick-start-3-steps) · [FAQ](#frequently-asked-questions) · [Official Website](https://share.zonu.win/)
+[What Is Zonu Share?](#what-is-zonu-share) · [Use Cases](#what-can-you-use-zonu-share-for) · [Downloads](#cross-platform-downloads--availability) · [Screenshots](#interface--screenshots) · [Why Zonu Share?](#why-zonu-share) · [Architecture](#how-it-works) · [Quick Start](#quick-start-3-steps) · [FAQ](#frequently-asked-questions) · [Discussions](https://github.com/zonu-win/zonu-share/discussions) · [Official Website](https://share.zonu.win/)
 
 <br />
 
-<img src=".github/assets/banner.svg" alt="Zonu Share — Remote Desktop, Screen Sharing & File Transfer by Zonu.Win" width="100%" />
+<img src=".github/assets/banner.png" alt="Zonu Share — Remote Desktop, Screen Sharing & File Transfer by Zonu.Win" width="100%" />
 
 </div>
 
@@ -377,6 +377,8 @@ Read all 12 detailed Q&As in [`docs/FAQ.md`](./docs/FAQ.md).
 | [`CHANGELOG.md`](./CHANGELOG.md) | Release history and `v1.0.0` highlights |
 | [`SECURITY.md`](./SECURITY.md) | Vulnerability reporting & SHA-256 verification policy |
 | [`SHA256SUMS.txt`](./SHA256SUMS.txt) | Official cryptographic checksums for all Windows, macOS, Linux & Android `v1.0.0` binaries |
+| [`CONTRIBUTING.md`](./CONTRIBUTING.md) | Bug reporting, feature requests & community guidelines |
+| [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md) | Community standards (Contributor Covenant v2.1) |
 | [`LICENSE`](./LICENSE) | 100% Freeware End-User License Agreement (EULA) |
 
 ---
