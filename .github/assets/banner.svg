@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-label="Zonu Share — 100% Freeware Screen Sharing, 4-Mode Remote Desktop Control and Encrypted File Transfer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07131c"/>
+      <stop offset="55%" stop-color="#0b2230"/>
+      <stop offset="100%" stop-color="#062c22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.18" cy="0.25" r="0.55">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.85" cy="0.75" r="0.5">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="420" rx="22" fill="url(#bg)"/>
+  <rect width="1280" height="420" rx="22" fill="url(#glow1)"/>
+  <rect width="1280" height="420" rx="22" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="1278" height="418" rx="21" fill="none" stroke="#1e3a4c" stroke-width="1.5"/>
+
+  <!-- Left Brand Badge -->
+  <rect x="64" y="56" width="228" height="34" rx="17" fill="#064e3b" stroke="#10b981" stroke-opacity="0.5"/>
+  <circle cx="84" cy="73" r="5" fill="#34d399"/>
+  <text x="98" y="78" fill="#a7f3d0" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="0.4">100% FREEWARE · RUST + TAURI v2</text>
+
+  <!-- Title & Subtitle -->
+  <text x="64" y="152" fill="#f8fafc" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="56" font-weight="800" letter-spacing="-1">Zonu Share</text>
+  <text x="64" y="196" fill="#cbd5e1" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="22" font-weight="500">4-Mode Remote Desktop Control, 60 FPS Screen Sharing &amp; Encrypted File Transfer</text>
+  <text x="64" y="228" fill="#94a3b8" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="16">WebRTC P2P · QUIC / Raw UDP · WireGuard Mesh · Direct LAN · Zero Telemetry · No Account Required</text>
+
+  <!-- Feature Pills -->
+  <g font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13.5" font-weight="600">
+    <rect x="64" y="264" width="154" height="36" rx="10" fill="#0f2937" stroke="#1e4055"/>
+    <text x="141" y="287" text-anchor="middle" fill="#34d399">DXGI 60 FPS Capture</text>
+
+    <rect x="230" y="264" width="158" height="36" rx="10" fill="#0f2937" stroke="#1e4055"/>
+    <text x="309" y="287" text-anchor="middle" fill="#38bdf8">3-Edge Remote HUD</text>
+
+    <rect x="400" y="264" width="180" height="36" rx="10" fill="#0f2937" stroke="#1e4055"/>
+    <text x="490" y="287" text-anchor="middle" fill="#a7f3d0">Argon2id + HMAC-SHA256</text>
+
+    <rect x="592" y="264" width="176" height="36" rx="10" fill="#0f2937" stroke="#1e4055"/>
+    <text x="680" y="287" text-anchor="middle" fill="#e2e8f0">LAN &amp; Tunnel File Share</text>
+  </g>
+
+  <!-- Platform Footer Strip -->
+  <text x="64" y="362" fill="#94a3b8" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="14" font-weight="600">Windows 10/11 (x64)   ·   macOS Universal   ·   Linux (.deb / .rpm / .AppImage)   ·   Android (.apk)</text>
+  <text x="1216" y="362" text-anchor="end" fill="#34d399" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="15" font-weight="700">share.zonu.win</text>
+
+  <!-- Right Card Visual -->
+  <g transform="translate(888, 64)">
+    <rect width="328" height="252" rx="18" fill="#0b1b26" stroke="#1e3a4c" stroke-width="1.5"/>
+    <rect x="18" y="18" width="292" height="32" rx="8" fill="#0f2937"/>
+    <circle cx="34" cy="34" r="5" fill="#10b981"/>
+    <text x="48" y="39" fill="#e2e8f0" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12.5" font-weight="700">This Workstation · Service Ready</text>
+
+    <text x="20" y="76" fill="#94a3b8" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">YOUR ZONU ACCESS ID</text>
+    <text x="20" y="114" fill="#f8fafc" font-family="Consolas, monospace" font-size="30" font-weight="800" letter-spacing="3">348 561 769</text>
+
+    <rect x="20" y="134" width="136" height="44" rx="10" fill="#064e3b" stroke="#10b981" stroke-opacity="0.6"/>
+    <text x="32" y="153" fill="#a7f3d0" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11" font-weight="700">QUIC / Raw UDP</text>
+    <text x="32" y="169" fill="#6ee7b7" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="10">TLS 1.3 · 0-RTT</text>
+
+    <rect x="168" y="134" width="140" height="44" rx="10" fill="#0f2937" stroke="#1e3a4c"/>
+    <text x="180" y="153" fill="#e2e8f0" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11" font-weight="700">WebRTC / WG / LAN</text>
+    <text x="180" y="169" fill="#94a3b8" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="10">4 Transport Modes</text>
+
+    <rect x="20" y="194" width="288" height="38" rx="10" fill="url(#accent)"/>
+    <text x="164" y="218" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13.5" font-weight="700">Connect to Remote Device →</text>
+  </g>
+</svg>

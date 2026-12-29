@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Official Website & User Guide
+    url: https://share.zonu.win/guide
+    about: Browse the full Zonu Share User Guide, FAQ, and SHA-256 Download Verifier.
+  - name: Security Vulnerability Disclosure
+    url: https://github.com/zonu-win/zonu-share/blob/main/SECURITY.md
+    about: Please report security issues privately via info@zonu.win.

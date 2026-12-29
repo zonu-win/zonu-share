@@ -1,0 +1,32 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in Zonu Share
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Operating System / Platform
+      options:
+        - Windows 11 (x64)
+        - Windows 10 (x64)
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Linux (.deb / .rpm / .AppImage)
+        - Android (.apk)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Zonu Share Version
+      placeholder: "v1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug
+      description: Clear summary of what went wrong and steps to reproduce.
+    validations:
+      required: true
