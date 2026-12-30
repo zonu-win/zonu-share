@@ -2,14 +2,17 @@
 
 All notable changes to **Zonu Share** are documented in this file.
 
-## [1.0.0] — 2026-12-29
+## [1.0.0] — 2026-12-30
 
 ### Added
-- **4-Mode Remote Desktop Transport Engine:**
-  - **WebRTC P2P** (`UDP + STUN/TURN`) for instant peer-to-peer remote sessions across NATs.
-  - **QUIC / Raw UDP** (`Rust quinn` + TLS 1.3 0-RTT) for ultra-low-latency native streaming.
+- **Full-Duplex 4-Mode Remote Desktop Transport Engine (Desktop + Android):**
+  - **WebRTC P2P** (`UDP + STUN/TURN`) for instant cross-network remote sessions across Wi-Fi, Ethernet, 4G, and 5G.
+  - **QUIC / Raw UDP** (`Rust quinn` + TLS 1.3 0-RTT) with bidirectional live video, input control, chat, clipboard, annotations, and file transfer.
   - **WireGuard Mesh** (`UDP Tunnel` auto-detection & routing) for private encrypted mesh networks.
-  - **Direct LAN** (`TCP / UDP`) for zero-overhead gigabit local Wi-Fi and Ethernet remote control.
+  - **Direct LAN** (`TLS 1.3 QUIC / UDP`) for zero-overhead gigabit local Wi-Fi and Ethernet remote control.
+  - **Strict Single-Mode Lock:** Transport switching is locked whenever any live session or non-WebRTC listener is active.
+- **Live Two-Way Audio & Android Native Host Support:** WebView microphone capture, Android 10+ `AudioPlaybackCapture` internal system audio, `MediaProjection` screen streaming, `AccessibilityService` touch/swipe/text/nav control, and `WifiLock` + `WakeLock` foreground keep-alive.
+- **Persistent Mandatory Force-Update Gate:** Online version manifest verification (`https://share.zonu.win/version.json`) with offline-persistent lock enforcement when a required security/protocol update is published.
 - **Hardware-Accelerated Capture Pipeline:** Windows DXGI Desktop Duplication + Media Foundation H.264 hardware encoding path (up to 60 FPS) with automatic GDI fallback.
 - **3-Edge Collapsible Remote Session HUD:**
   - **Top Edge:** Full screen recording controls, instant screenshot capture, live annotation/drawing tools, display switcher, Fit/1:1/Fullscreen viewport modes, and View-Only / Audio / Privacy Screen toggles.
