@@ -16,7 +16,7 @@ flowchart TB
   end
 
   subgraph CORE["Native Rust Engine (Tauri v2 · 25 Modules · Zero Telemetry)"]
-    CAP["Screen Capture & Encode\nDXGI Desktop Duplication + H.264 HW (MFT/NVENC/VT/VAAPI)"]
+    CAP["OS Capture & Input\nWin: DXGI/GDI+SendInput · Android: MediaProjection+Accessibility"]
     INP["OS Input Injection\nMouse / Keyboard / Clipboard / Multi-Monitor"]
     PERM["PermissionGuard\n8 Live Toggles + View-Only Mic Rule"]
     AUTH["Auth & Crypto Vault\nArgon2id + HMAC-SHA256 + CSPRNG Tokens"]

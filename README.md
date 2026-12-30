@@ -32,7 +32,7 @@
 
 **Zonu Share** is a lightweight, privacy-first **cross-platform remote desktop, screen sharing, and bidirectional file transfer suite** engineered with **Rust** and **Tauri v2** by **Zonu.Win (Zonu Organisation)**. Instead of fighting commercial-use timeouts, bloated 100 MB Electron installers, mandatory cloud accounts, or slow relay-only streams, Zonu Share delivers native **60 FPS hardware-accelerated control** across **4 selectable transport modes** in a compact, zero-telemetry package.
 
-Switch on demand between **WebRTC P2P** (`UDP + STUN/TURN`), **QUIC / Raw UDP** (`Rust quinn · TLS 1.3 · 0-RTT`), **WireGuard Mesh** (`UDP Tunnel`), and **Direct LAN** (`TCP / UDP`) — powered by **DXGI Desktop Duplication** and GPU hardware encoding (**H.264 MFT / NVENC / VideoToolbox / VAAPI**). Control multiple partner workstations simultaneously from a clean **Multi-Session Tab Strip**, collaborate with the **3-Edge Collapsible Remote HUD** (Top: Screen Recording, Screenshot & Live Annotations; Left: Live File Share Drawer; Right: Real-Time Session Chat), and protect every host with **Dual Passwords (Argon2id)**, **8 engine-enforced Session Permissions**, and the **View Only + Microphone Rule**.
+Switch on demand between **WebRTC P2P** (`UDP + STUN/TURN`), **QUIC / Raw UDP** (`Rust quinn · TLS 1.3 · 0-RTT`), **WireGuard Mesh** (`UDP Tunnel`), and **Direct LAN** (`TCP / UDP`) — powered by **Windows DXGI Desktop Duplication + Media Foundation H.264 / GDI**, **Android MediaProjection + AccessibilityService**, and native **Rust + Tauri v2** desktop/mobile builds. Control multiple partner workstations simultaneously from a clean **Multi-Session Tab Strip**, collaborate with the **3-Edge Collapsible Remote HUD** (Top: Screen Recording, Screenshot & Live Annotations; Left: Live File Share Drawer; Right: Real-Time Session Chat), and protect every host with **Dual Passwords (Argon2id)**, **8 engine-enforced Session Permissions**, and the **View Only + Microphone Rule**.
 
 Built natively for **Windows 10/11 (`x64`)**, **macOS Universal (Apple Silicon & Intel)**, **Linux (`x64` — `.deb`, `.rpm`, `.AppImage`)**, and **Android Universal (`ARM64 + ARMv7` `.apk`)**, Zonu Share also includes a hardened **1 MB Chunked Raw-Binary File Transfer** engine with QR code + LAN/Cloudflare Tunnel browser sharing.
 
@@ -193,7 +193,7 @@ Explore the real **Zonu Share v1.0.0** interface — click any image to zoom, or
   <tr>
     <td width="50%" align="center">
       <img src=".github/assets/screenshots/09-engine-settings-hardware-codec.png" alt="Engine Settings — Hardware GPU Encoding" /><br />
-      <sub><b>Engine Settings</b> — Configure <code>30 / 60 / 120 FPS</code> caps, <code>YUV 4:2:0</code> / <code>YUV 4:4:4 (Crisp Text)</code>, GPU Hardware Acceleration (<code>NVENC / VideoToolbox / VAAPI</code>), and Adaptive Bitrate Scaling.</sub>
+      <sub><b>Engine Settings</b> — Configure <code>30 / 60 / 120 FPS</code> caps, <code>YUV 4:2:0</code> / <code>YUV 4:4:4 (Crisp Text)</code>, Windows DXGI / Media Foundation GPU acceleration &amp; platform codec profiles, and Adaptive Bitrate Scaling.</sub>
     </td>
     <td width="50%" align="center">
       <img src=".github/assets/screenshots/10-network-and-relays.png" alt="Network & Relays — NAT Traversal & LAN Discovery" /><br />
@@ -233,7 +233,7 @@ Explore the real **Zonu Share v1.0.0** interface — click any image to zoom, or
 | **Pricing & Commercial Use** | **$0 Forever (100% Freeware)** | Paid seats / 5-min lockouts | Free (complex setup) |
 | **Account / Cloud Sign-In** | **None Required** | Mandatory accounts | None |
 | **4 Selectable Transports** | **WebRTC · QUIC · WireGuard · LAN** | Proprietary relay only | Single protocol |
-| **Hardware 60/120 FPS Capture** | **DXGI + H.264 HW (MFT/NVENC/VT/VAAPI)** | Tier-gated | Limited / CPU-heavy |
+| **Native Capture & Input** | **Win DXGI+SendInput · Android MediaProjection+Accessibility** | Tier-gated | Limited / CPU-heavy |
 | **3-Edge Collapsible Remote HUD** | **Top Rec/Annotate · Left Files · Right Chat** | Cluttered floating bars | None |
 | **View Only + Microphone Rule** | **Engine-Enforced Rust `PermissionGuard`** | Manual policy menus | None |
 | **Raw-Binary File Transfer + QR Link** | **1 MB Chunked + LAN/Tunnel Browser Link** | Paid add-on / size caps | Separate FTP/SMB |
@@ -251,7 +251,7 @@ Explore the real **Zonu Share v1.0.0** interface — click any image to zoom, or
 | **4. Bidirectional File Transfer** | **1 MB chunked raw-binary stream** with zero Base64 overhead across `Partner Folder`, `My Shared Folder`, `Both Sides (Split)`, `Live Stream Queue`, and `Tunnel & Wi-Fi Link` (QR code + LAN IP / Cloudflare HTTPS browser sharing). |
 | **5. Security & Access** | Auto-rotated Temporary PIN, local **Argon2id** Permanent Password vault, brute-force lockout (5 attempts), 2FA TOTP preference, cryptographic `SHA256` device fingerprint, and Access Control Lists (ACL). |
 | **6. Session History** | Local auditable connection log with Average FPS, Median RTT Latency, direction/mode filters, and one-click **CSV Export**. |
-| **7. Engine Settings** | **30 / 60 / 120 FPS** target caps, **YUV 4:2:0 / 4:4:4 (Crisp Text)**, GPU Hardware Acceleration (`NVENC / VideoToolbox / VAAPI`), Adaptive Bitrate Scaling, Opus audio, and silent System Tray startup. |
+| **7. Engine Settings** | **30 / 60 / 120 FPS** target caps, **YUV 4:2:0 / 4:4:4 (Crisp Text)**, Windows DXGI + Media Foundation GPU acceleration & platform codec profiles, Adaptive Bitrate Scaling, Opus audio, and silent System Tray startup. |
 | **8. Network & Relays** | Dual-Stack IPv4/IPv6 NAT diagnostics, Global Edge Relay latency probing, Self-Hosted Server & Proxy settings, and zero-server **LAN Direct Signaling + HMAC-SHA256 Handshake** verification. |
 | **9. Offline Guide & About** | Bundled searchable **User Guide**, **Privacy Policy**, **Terms & Conditions**, **100% Freeware License**, live runtime specs, and one-click `.txt`/`.json` diagnostic exports. |
 
@@ -308,11 +308,11 @@ flowchart LR
 | --- | --- |
 | **Supported Platforms** | Windows 10/11 `x64`, macOS Universal (`Apple Silicon + Intel`), Linux `x64`, Android 10+ Universal (`ARM64 + ARMv7`) |
 | **Core Engine** | Rust (Tokio + Quinn + Tauri v2 · 25 native modules) + React 19 + TypeScript + Tailwind CSS 4 |
-| **Screen Capture & Codec** | Windows DXGI Desktop Duplication + H.264 HW (MFT / NVENC / QuickSync), macOS VideoToolbox, Linux VAAPI (30/60/120 FPS) |
+| **Screen Capture & Input** | Windows: DXGI Desktop Duplication + Win32 GDI + `SendInput` · Android: `MediaProjection` + `AccessibilityService` + `AudioPlaybackCapture` · macOS/Linux: Native Rust + Tauri v2 controller, file transfer & WebRTC capture (OS-native ScreenCaptureKit/PipeWire host input is separate from Windows Win32) |
 | **Transport Modes** | 1. WebRTC P2P (`DTLS-SRTP`) · 2. QUIC / Raw UDP (`TLS 1.3 · 0-RTT`) · 3. WireGuard Mesh (`UDP`) · 4. Direct LAN (`TCP/UDP`) |
 | **Authentication & Security** | Argon2id local vault, HMAC-SHA256 LAN challenge-response, CSPRNG session tokens, CSRF guards, symlink sandbox, brute-force lockout |
 | **Tray & Close Protection** | Active sessions auto-minimize to System Tray on close; idle close shows 3-way Exit Dialog (`Background Process`, `Exit`, `Cancel`) |
-| **Cloud Storage / Telemetry** | None (`0 bytes` uploaded to Zonu.Win servers · `0` analytics or tracking requests) |
+| **App Telemetry / Cloud** | None (`0 bytes` uploaded · `0` in-app analytics SDKs; the showcase website `share.zonu.win` discloses GTM traffic analytics separately in its Privacy Policy) |
 | **License & Publisher** | 100% Freeware — Published by **Zonu.Win (Zonu Organisation)** |
 
 ---

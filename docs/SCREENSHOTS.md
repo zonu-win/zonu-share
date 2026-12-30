@@ -87,7 +87,7 @@ A complete 12-screen visual tour of **Zonu Share v1.0.0** — covering the deskt
 
 ![Engine Settings](../.github/assets/screenshots/09-engine-settings-hardware-codec.png)
 
-- **Hardware-Accelerated Capture & Encoding** — Toggle **DXGI Desktop Duplication** and GPU hardware codecs (`NVENC` / `Media Foundation` / `VideoToolbox` / `VAAPI`), pick target frame rate caps (`30 FPS`, `60 FPS`, `120 FPS`), and choose **YUV 4:2:0 (Fast)** or **YUV 4:4:4 (Crisp Text)**.
+- **Hardware-Accelerated Capture & Encoding** — Toggle **DXGI Desktop Duplication** and Windows Media Foundation H.264 / GDI fallback, Android MediaProjection, and platform codec profiles, pick target frame rate caps (`30 FPS`, `60 FPS`, `120 FPS`), and choose **YUV 4:2:0 (Fast)** or **YUV 4:4:4 (Crisp Text)**.
 - **4 Configuration Sections** — **`Display & Codec`**, **`General & Startup`** (silent background startup, System Tray close guard), **`Audio & Input`** (Opus audio, clipboard sync), and **`Recording & Hotkeys`** with one-click **`Reset Defaults`**.
 
 ---
