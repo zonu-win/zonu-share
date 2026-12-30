@@ -312,7 +312,7 @@ flowchart LR
 | **Transport Modes** | 1. WebRTC P2P (`DTLS-SRTP`) · 2. QUIC / Raw UDP (`TLS 1.3 · 0-RTT`) · 3. WireGuard Mesh (`UDP`) · 4. Direct LAN (`TCP/UDP`) |
 | **Authentication & Security** | Argon2id local vault, HMAC-SHA256 LAN challenge-response, CSPRNG session tokens, CSRF guards, symlink sandbox, brute-force lockout |
 | **Tray & Close Protection** | Active sessions auto-minimize to System Tray on close; idle close shows 3-way Exit Dialog (`Background Process`, `Exit`, `Cancel`) |
-| **App Telemetry / Cloud** | None (`0 bytes` uploaded · `0` in-app analytics SDKs; the showcase website `share.zonu.win` discloses GTM traffic analytics separately in its Privacy Policy) |
+| **App Telemetry / Cloud** | None (`0 bytes` uploaded · `0` in-app analytics SDKs; the showcase website `share.zonu.win` discloses GTM & Cloudflare Web Analytics separately in its Privacy Policy) |
 | **License & Publisher** | 100% Freeware — Published by **Zonu.Win (Zonu Organisation)** |
 
 ---
